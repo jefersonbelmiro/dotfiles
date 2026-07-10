@@ -7,7 +7,7 @@ config.font_size = 16
 config.font = wezterm.font("Hack Nerd Font")
 
 config.tab_max_width = 40
--- config.enable_wayland = true
+config.enable_wayland = false
 -- config.prefer_egl = true
 
 -- wezterm.on('update-status', function(window, pane)
@@ -105,7 +105,7 @@ config.colors = {
 --config.window_decorations = "TITLE | RESIZE"
 --config.window_decorations = "INTEGRATED_BUTTONS|RESIZE"
 
-config.window_decorations = "INTEGRATED_BUTTONS|RESIZE"
+config.window_decorations = "NONE"
 
 -- config.integrated_title_buttons = { "Hide", "Maximize", "Close" }
 --config.window_background_opacity = 0.9
