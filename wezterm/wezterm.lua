@@ -27,6 +27,7 @@ config.enable_wayland = false
 config.colors = {
 	cursor_bg = "white",
 	cursor_border = "white",
+  background = '#111',
 
 	tab_bar = {
 		-- The color of the strip that goes along the top of the window
@@ -113,9 +114,9 @@ config.hide_tab_bar_if_only_one_tab = false
 config.use_fancy_tab_bar = false
 --config.show_tab_index_in_tab_bar = false
 
-config.window_background_image = wezterm.home_dir .. "/dotfiles/wallpaper/4.jpg"
+-- config.window_background_image = wezterm.home_dir .. "/dotfiles/wallpaper/2.jpg"
 config.window_background_image_hsb = {
-	brightness = 0.04,
+	brightness = 0.02,
 
 	hue = 1.0,
 
@@ -218,10 +219,10 @@ config.window_frame = {
 }
 
 config.window_padding = {
-	right = 2,
-	left = 2,
-	top = 2,
-	bottom = 2,
+	right = 0,
+	left = 0,
+	top = 8,
+	bottom = 0,
 }
 
 -- if os.getenv("KDE_FULL_SESSION") == "true" then

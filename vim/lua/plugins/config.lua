@@ -29,6 +29,11 @@ return {
   },
 
   {
+    "lewis6991/gitsigns.nvim", -- Another common Git integration
+    enabled = false,
+  },
+
+  {
     "folke/snacks.nvim",
     opts = {
       words = {
