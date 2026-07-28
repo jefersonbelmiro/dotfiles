@@ -18,6 +18,8 @@ vim.opt.virtualedit = "all"
 vim.opt.backup = false
 vim.opt.writebackup = false
 vim.opt.swapfile = false
+-- remove search counter [2/2]
+vim.opt.shortmess:append("S")
 
 vim.keymap.set("t", "<Esc><Esc>", "<C-\\><C-n>")
 --vim.keymap.set("n", "<C-c>", '"+yy', { noremap = true, silent = true })

@@ -221,7 +221,7 @@ config.window_frame = {
 config.window_padding = {
 	right = 0,
 	left = 0,
-	top = 8,
+	top = 0,
 	bottom = 0,
 }
 
