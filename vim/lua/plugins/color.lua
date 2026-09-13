@@ -87,9 +87,10 @@ return {
         end,
         -- This callback can be used to override the colors used in the extended palette.
         after_palette = function(palette) 
-          vim.cmd("highlight StatusLine guibg=NONE")
-          vim.cmd("highlight StatusLineNC guibg=NONE")
-          vim.cmd("highlight TabLineFill guibg=NONE")
+          -- vim.cmd("highlight StatusLine guibg=NONE")
+          -- vim.cmd("highlight StatusLineNC guibg=NONE")
+          -- vim.cmd("highlight TabLineFill guibg=NONE")
+          -- vim.cmd("highlight link @constant.macro Function")
         end,
         -- This callback can be used to override highlights before they are applied.
         on_highlight = function(highlights, palette) 
@@ -104,6 +105,7 @@ return {
           highlights.StatusLine = { bg = 'NONE' }
           highlights.StatusLineNC = { bg = 'NONE' }
           highlights.TabLineFill = { bg = 'NONE'}
+          highlights['@constant.macro'] = { link = 'Function'}
 
           -- -- Loop through and clear every single lualine section background
           -- local sections = { 'a', 'b', 'c', 'x', 'y', 'z' }
@@ -175,6 +177,7 @@ return {
 
       vim.cmd("highlight StatusLine guibg=NONE")
       vim.cmd("highlight StatusLineNC guibg=NONE")
+      vim.cmd("highlight link @constant.macro Function")
     end,
   },
 
