@@ -38,6 +38,7 @@ return {
         -- Override colors
         -- These will be merged into the active palette (Dark or Light)
         -- Example default palette for dark background:
+        -- tokyonight-moon Norml  guifg=#c8d3f5 guibg=#222436
         colors = {
           bg = "#101010",
           fg = "#b0b0b0",
@@ -68,6 +69,7 @@ return {
         on_highlights = function(hl, c)
           hl.StatusLine = { bg = 'NONE' }
           hl.StatusLineNC = { bg = 'NONE' }
+          hl['@constant.macro'] = { link = 'Function'}
         end,
       })
       -- vim.cmd("colorscheme koda")
